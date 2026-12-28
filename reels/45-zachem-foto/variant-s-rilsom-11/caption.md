@@ -8,4 +8,4 @@
 
 #ортодонт #брекеты #фотопротокол #прикус #душанбе
 
-Модели зубов: BodyParts3D © DBCLS, CC BY-SA 2.1 JP
+BodyParts3D © DBCLS, CC BY-SA 2.1 JP
